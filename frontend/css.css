@@ -1,0 +1,109 @@
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  align-items: center;
+  background: rgb(173, 173, 204);
+}
+
+.MainText {
+  font-size: 45px;
+}
+
+.authentication {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  width: 550px;
+  row-gap: 20px;
+  align-items: center;
+}
+
+.nameaut,
+.passwordaut {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.inputdata_aut {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.inputLgnSc {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 500px;
+  padding-right: 100px;
+}
+
+.btn_aut {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.btnlogin {
+  padding: 10px 90px;
+  border-radius: 10px;
+  border: none;
+  transition: all 500ms;
+  border-radius: 10px;
+}
+
+.btnlogin:hover {
+  transform: scale(1.1);
+  background: rgb(137, 137, 197);
+}
+
+.btnreg {
+  text-decoration: none;
+  color: rgb(70, 70, 116);
+  font-weight: 500;
+  font-size: 15px;
+  text-align: center;
+  transition: all 500ms;
+}
+
+.btnreg:hover {
+  transform: scale(1.1);
+}
+
+/* Регистрация  */
+
+.registration {
+  text-align: center;
+  width: 100%;
+}
+
+.InputData {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  align-items: center;
+  row-gap: 10px;
+  margin: 10px;
+}
+
+.inputReg {
+  width: 23%;
+  padding: 15px 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+.btnauthorization {
+  border: none;
+  margin: 20px 0;
+  padding: 20px 100px;
+  border-radius: 10px;
+  transition: all 500ms ease;
+}
+
+.btnauthorization:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}

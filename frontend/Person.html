@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="Person.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div class="logo">
+          <img
+            src="Изображения/{121778CD-A1DF-40E9-A7DF-58E4D5FFDB31} 1.png"
+            alt=""
+          />
+        </div>
+        <nav class="navbar">
+          <a href="#" class="active">Главная</a>
+          <a href="./Credit.html">Мои кредиты</a>
+          <a href="#">Платежи</a>
+          <a href="./Additionally.html">Профиль</a>
+          <a href="#" id="logoutBtn" class="navExit">Выйти</a>
+        </nav>
+      </div>
+
+      <main class="page-content container">
+        <div class="page-content__head">
+          <div class="content__headname">
+            <p class="content__first" id="HeadFullName"></p>
+            <p id="informative" class="contet__informative">
+              Ваш личный кабинет
+            </p>
+          </div>
+          <div class="content__header-actions">
+            <button
+              type="button"
+              class="notifications-btn"
+              aria-label="Уведомления"
+            >
+              <span class="notifications-badge"
+                ><img
+                  src="Изображения/Колокол.png"
+                  width="20px"
+                  height="20px"
+                  alt=""
+              /></span>
+            </button>
+
+            <button
+              type="button"
+              class="user-avatar"
+              aria-label="Профиль пользователя"
+            >
+              <span id="avatar"></span>
+            </button>
+          </div>
+        </div>
+        <div class="page-content__stats">
+          <div class="stats">
+            <div class="stat-card stat-card1">
+              <div class="stat-card1__icon">
+                <img
+                  src="Изображения/Люди для формы активные кредиты.png"
+                  alt=""
+                />
+              </div>
+              <div class="statItem stat-card1__body">
+                <span class="stat-card1__title">Активные кредиты</span>
+                <p id="ColCredit" class="stat_card1__value"></p>
+              </div>
+            </div>
+
+            <div class="stat-card stat-card2">
+              <div class="stat-card2__icon">
+                <img
+                  src="Изображения/Деньги для формы общая задолжность.png"
+                  alt=""
+                />
+              </div>
+              <div class="statItem stat-card2__body">
+                <span class="stat-card2__title">Общая задолжность</span>
+                <p id="ColDolg" class="stat_card2__value"></p>
+              </div>
+            </div>
+
+            <div class="stat-card stat-card3">
+              <div class="statItem stat-card3__icon">
+                <img
+                  src="Изображения/Предупреждение для количества задолжностей.png"
+                  alt=""
+                />
+              </div>
+              <div class="statItem stat-card3__body">
+                <span class="stat-card2__title">Просрочка</span>
+                <p id="ColDoverdue" class="stat_card3__value"></p>
+              </div>
+            </div>
+
+            <div class="stat-card stat-card4">
+              <div class="stat-card4__icon">
+                <img
+                  src="Изображения/Календарь для карточки даты ближайшего платежа.png"
+                  alt=""
+                />
+              </div>
+              <div class="statItem stat-card4__body">
+                <span class="stat-card2__title">Ближайший платёж</span>
+                <p id="DatePayment" class="stat_card4__value"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="client-summary">
+          <div class="FirstCard">
+            <div class="FirstCard__head">
+              <p class="head__credit">Мои кредиты</p>
+              <a href="./Credit.html" class="head__allcredit">Все кредиты</a>
+            </div>
+            <div class="FirstCard__dawn">
+              <div class="FirstCard__dawn-head">
+                <span
+                  class="FirstCard__dawn-titleCreditNum"
+                  id="CreditNum"
+                ></span>
+              </div>
+              <div class="FirstCard__dawn-row">
+                <span class="FirstCard__dawn-sum" id="SumCreditText"
+                  >Сумма Кредита</span
+                >
+                <span class="FirstCard__dawn-sum" id="SumCredit"></span>
+              </div>
+              <div class="FirstCard__dawn-row">
+                <span
+                  class="FirstCard__dawn-RemainingDebt"
+                  id="RemainingDebtCreditText"
+                  >Остаток задолжности</span
+                >
+                <span
+                  class="FirstCard__dawn-RemainingDebt"
+                  id="RemainingDebtsCredit"
+                ></span>
+              </div>
+
+              <div class="FirstCard__dawn-row">
+                <span class="FirstCard__dawn-Percent" id="PercentCreditText"
+                  >Процентная ставка</span
+                >
+                <span class="FirstCard__dawn-Percent" id="PercentCredit"></span>
+              </div>
+
+              <div class="FirstCard__dawn-row">
+                <span class="FirstCard__dawn-Industy">Область</span>
+                <span class="FirstCard__dawn-Industy" id="IndustyText"></span>
+              </div>
+
+              <div class="FirstCard__dawn-row">
+                <span class="FirstCard__dawn-DateReturn"
+                  >Дата следующего платежа</span
+                >
+                <span
+                  class="FirstCard__dawn-DateReturn"
+                  id="DateReturnText"
+                ></span>
+              </div>
+            </div>
+
+            <div class="credit-progress">
+              <div class="credit-progress__track">
+                <div
+                  class="credit-progress__fill"
+                  id="creditProgressFill"
+                ></div>
+              </div>
+              <span
+                class="credit-progress__label"
+                id="creditProgressLabel"
+              ></span>
+            </div>
+            <button class="MoreFirstCard">Подробнее</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="Person.js"></script>
+  </body>
+</html>

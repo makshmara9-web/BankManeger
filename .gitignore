@@ -1,0 +1,24 @@
+# C# / .NET / Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Frontend / Node.js (если используется или появится позже)
+node_modules/
+dist/
+build/
+
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.json
+
+# Системные файлы (Windows / macOS)
+Thumbs.db
+.DS_Store

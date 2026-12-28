@@ -1,0 +1,369 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+html {
+  margin: 0;
+  padding: 0;
+  background-image: url("/Изображения/Задний\ фон.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+th,
+td {
+  padding: 8px 24px;
+  text-align: left;
+}
+
+ul li {
+  list-style: none;
+}
+
+.header {
+  background: rgb(48, 49, 63);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 16px;
+  row-gap: 50px;
+  width: 240px;
+  min-height: 100vh;
+  max-width: 10%;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  flex: 1;
+}
+
+.logo {
+  width: 70px;
+  height: 50px;
+  transition: all 500ms ease;
+}
+
+.logo:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.navbar .active {
+  background: rgb(24, 50, 107);
+  border-radius: 10px;
+  padding: 10px 10px;
+}
+
+.navbar > a {
+  padding: 10px 10px;
+  font-size: 20px;
+  font-weight: 550;
+
+  transition: all 100ms ease;
+}
+
+.navbar > :not(.active):hover {
+  background: rgb(32, 32, 54);
+  border-radius: 10px;
+}
+
+.navExit {
+  margin-top: auto;
+}
+
+.app {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Линия прогресса */
+
+.ProgressCredit {
+  margin-top: 15px;
+}
+
+.Info-Credit-Progress {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.credit-progress {
+  height: 100px;
+  border-radius: 10px;
+  background: #577ab1;
+}
+
+.credit-progress__track {
+  transition: all 500ms ease;
+}
+
+.credit-progress__track:hover {
+  transform: scaleY(0.9);
+}
+
+.credit-progress {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.credit-progress__track {
+  flex: 1;
+  height: 20px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.credit-progress__fill {
+  width: 70%;
+  height: 100%;
+  background: rgb(5, 83, 199);
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+
+/* Информация о взятых кредитах */
+
+.contentCredit {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 100px;
+  /* display: flex;
+  justify-content: space-between; */
+}
+
+.TakeCredit {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  max-width: 500px;
+  flex: 1;
+}
+
+.InfoCredit {
+  display: flex;
+  flex-direction: row;
+  margin-top: 20px;
+  max-width: 450px;
+}
+
+.Card1-total-repaid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  column-gap: 30px;
+  row-gap: 20px;
+}
+
+.Creditdata {
+  border-radius: 10px;
+  padding: 10px 15px;
+  background: #1e293b;
+}
+
+.data-item {
+  color: #f8fafc;
+}
+
+.Credit-repaid__head {
+  display: flex;
+  flex-direction: column;
+  /* background: rgb(8, 186, 59); */
+  row-gap: 10px;
+}
+
+.Credit-OverduePaymentCount {
+  display: flex;
+  flex-direction: column;
+  /* background: rgb(202, 29, 29); */
+  row-gap: 10px;
+}
+
+.Credit-TotalCreditCount {
+  display: flex;
+  flex-direction: column;
+  /* background: rgb(240, 235, 70); */
+  row-gap: 10px;
+}
+
+.Credit-TotalCreditAmount {
+  display: flex;
+  flex-direction: column;
+  /* background: rgb(224, 42, 227);. */
+  row-gap: 10px;
+}
+
+.font-style,
+.Head-Infodata {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.data-item {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.info-total-repaid {
+  color: #34d399;
+}
+
+.info-OvarduePayment {
+  color: #f87171;
+}
+
+.info-TotalCreditCount {
+  color: #60a5fa;
+}
+
+.info-TotalCreditAmount {
+  color: #fbbf24;
+}
+
+/* Взятие кредита */
+
+.Head-Infodata {
+  text-align: center;
+}
+
+.TakeCredit {
+  display: flex;
+  flex-direction: column;
+  background: #1e293b;
+  flex: 1;
+  border-radius: 10px;
+  padding: 10px 15px;
+  color: #ffffff;
+}
+
+.InputData {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #ffffff;
+}
+
+.TakeCreditdata {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  padding: 10px 15px;
+}
+
+.procentdata {
+  border-radius: 10px;
+  padding: 10px 15px;
+}
+
+.procentdata:invalid {
+  color: #757575;
+}
+
+.WhatTakenInputCredit {
+  padding: 10px 10px;
+  border: 2px solid black;
+}
+
+.textCredit {
+  font-size: 20px;
+  font-weight: 600;
+}
+.targetCredit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* расстояние между мишенью и текстом */
+}
+
+.targetCredit::before {
+  content: "🎯";
+  filter: hue-rotate(220deg) saturate(1.5); /* делает мишень синей */
+}
+
+.Summcredit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* расстояние между мишенью и текстом */
+}
+
+.Summcredit::before {
+  content: "💰";
+  filter: hue-rotate(220deg) saturate(1.5); /* делает мишень синей */
+}
+
+.procentLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* расстояние между мишенью и текстом */
+}
+
+.procentLabel::before {
+  content: "🧮";
+  display: inline-block;
+  margin-right: 8px;
+  filter: sepia(1) hue-rotate(190deg) saturate(4.5) brightness(0.95);
+}
+
+.extraInfo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* расстояние между мишенью и текстом */
+}
+
+.extraInfo::before {
+  content: "📝";
+  display: inline-block;
+  margin-right: 8px;
+  filter: sepia(1) hue-rotate(190deg) saturate(4.5) brightness(0.95);
+}
+
+.CreditButton {
+  padding: 10px 15px;
+  border-radius: 3px;
+  border: none;
+  transition: all 200ms ease;
+}
+
+.CreditButton:hover {
+  background: rgb(60, 85, 110);
+}
+
+/* Все кредиты */
+
+.AllCredit-info-head {
+  text-align: center;
+}
+
+.AllCredit-contentCredit {
+  background: #1e293b;
+  padding: 0px 15px;
+  border-radius: 10px;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.Tabledata {
+  background: rgb(39, 55, 76);
+  border-radius: 10px;
+  transition: all 1s ease;
+}
+
+.Tabledata:hover {
+  background: rgb(58, 81, 112);
+}

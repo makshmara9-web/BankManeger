@@ -1,0 +1,10 @@
+POST http://localhost:5119/api/BankClient
+Content-Type: application/json
+
+{
+  "FirstName": "Данил",
+  "LastName": "Иванов",
+  "login": "Kulich",
+  "password": "21141",
+  "HBD": "2007-04-05"
+}

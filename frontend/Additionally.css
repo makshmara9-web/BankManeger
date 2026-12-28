@@ -1,0 +1,136 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+html {
+  margin: 0;
+  padding: 0;
+  background-image: url("/Изображения/Задний\ фон.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+th,
+td {
+  padding: 8px 24px;
+  text-align: left;
+}
+
+ul li {
+  list-style: none;
+}
+
+.header {
+  background: rgb(48, 49, 63);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 16px;
+  row-gap: 50px;
+  width: 240px;
+  min-height: 100vh;
+  max-width: 10%;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  flex: 1;
+}
+
+.logo {
+  width: 70px;
+  height: 50px;
+  transition: all 500ms ease;
+}
+
+.logo:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.navbar .active {
+  background: rgb(24, 50, 107);
+  border-radius: 10px;
+  padding: 10px 10px;
+}
+
+.navbar > a {
+  padding: 10px 10px;
+  font-size: 20px;
+  font-weight: 550;
+
+  transition: all 100ms ease;
+}
+
+.navbar > :not(.active):hover {
+  background: rgb(32, 32, 54);
+  border-radius: 10px;
+}
+
+.navExit {
+  margin-top: auto;
+}
+
+.app {
+  display: flex;
+  flex-direction: row;
+}
+
+.Information {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  row-gap: 10px;
+  background: rgb(41, 60, 79);
+}
+
+.Data-Information {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  color: #fff;
+  row-gap: 20px;
+  justify-content: center;
+  column-gap: 50px;
+  padding: 10px 15px;
+}
+
+.Dataaggregate {
+  display: flex;
+  flex-direction: column;
+}
+
+.InputDATA {
+  padding: 10px 15px;
+}
+
+.BtnAdditianally {
+  border: none;
+  padding: 10px 15px;
+  transition: all 500ms ease;
+  margin: 10px 10px;
+}
+
+.BtnAdditianally:hover {
+  background: rgb(65, 79, 118);
+}
+
+.no-hover {
+  pointer-events: none;
+  background-color: #f3f4f6;
+  color: #4b5563;
+}

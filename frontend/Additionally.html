@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="Additionally.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div class="logo">
+          <img
+            src="Изображения/{121778CD-A1DF-40E9-A7DF-58E4D5FFDB31} 1.png"
+            alt=""
+          />
+        </div>
+        <nav class="navbar">
+          <a href="./Person.html">Главная</a>
+          <a href="./Credit.html">Мои кредиты</a>
+          <a href="#">Платежи</a>
+          <a href="./Additionally.html" class="active">Профиль</a>
+          <a href="#" id="logoutBtn" class="navExit">Выйти</a>
+        </nav>
+      </div>
+
+      <main class="container">
+        <div class="Information">
+          <div class="Data-Information">
+            <div class="DataLastName Dataaggregate">
+              <label for="text">Фамилия</label>
+              <input
+                class="InputDATA no-hover"
+                id="LastNameData"
+                type="text "
+                placeholder="Хмара"
+                readonly
+              />
+            </div>
+
+            <div class="DataFirstName Dataaggregate">
+              <label for="text">Имя</label>
+              <input
+                class="InputDATA no-hover"
+                id="FirstNameData"
+                type="text "
+                placeholder="Максим"
+                readonly
+              />
+            </div>
+
+            <div class="DataPatronymik Dataaggregate">
+              <label for="text">Отчество</label>
+              <input
+                class="InputDATA no-hover"
+                type="text "
+                id="PreditorNameData"
+                placeholder="Александрович"
+                readonly
+              />
+            </div>
+
+            <div class="HomeAddres Dataaggregate">
+              <label for="text">Домашний аддрес</label>
+              <input
+                class="InputDATA"
+                id="HomeAddresData"
+                type="text "
+                placeholder="Новая 66"
+              />
+            </div>
+
+            <div class="DataEmail Dataaggregate">
+              <label for="text">Email</label>
+              <input
+                class="InputDATA"
+                id="EmailData"
+                type="text "
+                placeholder="email@gmail.com"
+              />
+            </div>
+
+            <div class="DataPhone Dataaggregate">
+              <label for="text">Телефон</label>
+              <input
+                class="InputDATA"
+                type="tel"
+                id="PhoneNumberData"
+                placeholder="+996 550 22 91 54"
+              />
+            </div>
+
+            <div class="WhereWork Dataaggregate">
+              <label for="text">Должность</label>
+              <input
+                class="InputDATA"
+                id="WordData"
+                type="text "
+                placeholder="Учитель"
+              />
+            </div>
+
+            <div class="HowMonthly Dataaggregate">
+              <label for="text">Ежемесячный доход</label>
+              <input
+                class="InputDATA"
+                id="IncomeData"
+                type="text "
+                placeholder="80000"
+              />
+            </div>
+          </div>
+          <button class="BtnAdditianally" id="BtnAdditianallyinfo">
+            Применить
+          </button>
+          <span id="CreditErrorData"></span>
+        </div>
+      </main>
+    </div>
+    <script src="./Additionally.js"></script>
+  </body>
+</html>

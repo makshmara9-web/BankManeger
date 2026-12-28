@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кредиты</title>
+    <link rel="stylesheet" href="Credit.css" />
+    <!-- <meta http-equiv="refresh" content="10" /> -->
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div class="logo">
+          <img
+            src="Изображения/{121778CD-A1DF-40E9-A7DF-58E4D5FFDB31} 1.png"
+            alt=""
+          />
+        </div>
+        <nav class="navbar">
+          <a href="./Person.html">Главная</a>
+          <a href="#" class="active">Мои кредиты</a>
+          <a href="#">Платежи</a>
+          <a href="./Additionally.html">Профиль</a>
+          <a href="#" id="logoutBtn" class="navExit">Выйти</a>
+        </nav>
+      </div>
+
+      <main class="container">
+        <div class="contentCredit">
+          <div class="InfoCredit">
+            <div class="Card Card1-total-repaid">
+              <div class="Creditdata Credit-repaid__head">
+                <span class="info-total-repaid font-style">Погашено</span>
+                <span class="data-total-repaid data-item" id="total-repaid-data"
+                  >213
+                </span>
+              </div>
+              <div class="Creditdata Credit-OverduePaymentCount">
+                <span class="info-OvarduePayment font-style">Просроченно</span>
+                <span
+                  class="data-OvarduePayment data-item"
+                  id="OvarduePayment-data"
+                  >23</span
+                >
+              </div>
+              <div class="Creditdata Credit-TotalCreditCount">
+                <span class="info-TotalCreditCount font-style"
+                  >Количество кредитов</span
+                >
+                <span
+                  class="data-TotalCreditCount data-item"
+                  id="TotalCreditCount -data"
+                  >23</span
+                >
+              </div>
+              <div class="Creditdata Credit-TotalCreditAmount">
+                <span class="info-TotalCreditAmount font-style"
+                  >Сумма всех кредитов
+                </span>
+                <span
+                  class="data-TotalCreditAmount data-item"
+                  id="total-TotalCreditAmount "
+                >
+                  32</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="AllCredit-contentCredit">
+            <div class="AllCredit-info-head">
+              <h1 class="Text-info">Все кредиты</h1>
+            </div>
+            <div class="Hero-AllCredit">
+              <table class="TableCreditData-Hero">
+                <thead>
+                  <tr>
+                    <th>Номер</th>
+                    <th>Сфера</th>
+                    <th>Cумма</th>
+                    <th>Вернул</th>
+                    <th>Процент</th>
+                    <th>Дата получения</th>
+                  </tr>
+                </thead>
+                <tbody id="BodyTableAllCredit">
+                  <!-- <tr class="Tabledata" id="TableDataCredit">
+                    <td>1</td>
+                    <td>Постройка дома</td>
+                    <td>1000000</td>
+                    <td>500000</td>
+                    <td>15.7</td>
+                    <td>2007-05-04</td>
+                  </tr> -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="TakeCredit">
+            <div class="Head-Infodata">Взятие Кредита</div>
+            <div class="Card TakeCreditdata">
+              <label class="textCredit targetCredit" for="text"
+                >Цель получения кредита</label
+              >
+              <textarea
+                class="WhatTakenInputCredit InputData"
+                id="datatakencredit"
+                type="text"
+              ></textarea>
+
+              <label class="textCredit Summcredit" for="text"
+                >Сумма кредита</label
+              >
+              <input
+                class="HowTakenInputCredit InputData"
+                id="DataHowTakenCredit"
+              />
+
+              <label class="textCredit procentLabel" for="text"
+                >Выберете желаемый процент</label
+              >
+              <select
+                class="procentdata InputData"
+                id="procent"
+                name="procent"
+                required
+              >
+                <option value="" selected disabled hidden></option>
+                <option value="10.51">10.51</option>
+                <option value="14.42">14.42</option>
+                <option value="20">20</option>
+              </select>
+
+              <label class="textCredit extraInfo" for="text"
+                >Дополнительная информация
+              </label>
+              <textarea
+                class="WhatTakenInputCredit InputData"
+                id="dataWhatTaken"
+                type="text"
+              ></textarea>
+
+              <button class="CreditButton" id="CreditBtn">
+                Отправить на рассмотрение
+              </button>
+              <span id="CreditErrorData"></span>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="./Credit.js"></script>
+  </body>
+</html>

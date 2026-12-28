@@ -1,0 +1,328 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  background-image: url("/Изображения/Задний\ фон.avif");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header {
+  background: rgb(48, 49, 63);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 16px;
+  row-gap: 50px;
+  width: 240px;
+  min-height: 100vh;
+  max-width: 10%;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+  flex: 1;
+}
+
+.logo {
+  width: 70px;
+  height: 50px;
+  transition: all 500ms ease;
+}
+
+.logo:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.navbar .active {
+  background: rgb(24, 50, 107);
+  border-radius: 10px;
+  padding: 10px 10px;
+}
+
+.navbar > a {
+  padding: 10px 10px;
+  font-size: 20px;
+  font-weight: 550;
+
+  transition: all 100ms ease;
+}
+
+.navbar > :not(.active):hover {
+  background: rgb(32, 32, 54);
+  border-radius: 10px;
+}
+
+.navExit {
+  margin-top: auto;
+}
+
+.app {
+  display: flex;
+  flex-direction: row;
+}
+
+/* Информация */
+
+.page-content__head {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.content__first {
+  font-weight: 600;
+  font-size: 4vh;
+}
+
+.contet__informative {
+  font-weight: 500;
+  font-size: 2vh;
+  margin-top: 10px;
+}
+
+.content__header-actions {
+  display: flex;
+  flex-direction: row;
+  column-gap: 20px;
+}
+
+.user-avatar,
+.notifications-btn {
+  border: none;
+  background: transparent;
+}
+
+.user-avatar {
+  background: rgb(86, 86, 177);
+  border-radius: 10vh;
+  width: 10;
+  aspect-ratio: 1;
+  color: white;
+}
+
+.user-avatar,
+.notifications-btn:hover {
+  cursor: pointer;
+}
+
+.page-content__stats {
+  display: flex;
+  flex-direction: row;
+}
+
+.stats {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  margin: 15px 0;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: row;
+  padding: 20px 15px;
+  width: 320px;
+  height: 130px;
+  border-radius: 20px;
+}
+
+.stat-card1 {
+  background: rgb(176, 176, 228);
+}
+
+.stat-card2 {
+  background: rgb(154, 235, 155);
+}
+
+.stat-card3 {
+  background: rgb(210, 133, 133);
+}
+
+.stat-card4 {
+  background: rgb(175, 122, 209);
+}
+
+.statItem > p {
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.statItem > span {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* Карточка с кредитом */
+
+.FirstCard {
+  display: flex;
+  flex-direction: column;
+  background: rgb(255, 255, 255);
+  border: 1px solid rgb(240, 233, 233);
+  max-width: 690px;
+  height: 450px;
+  row-gap: 10px;
+  padding: 10px 10px;
+  border-radius: 10px;
+}
+
+.FirstCard__head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgb(179, 177, 177);
+}
+
+.head__allcredit {
+  display: inline-flex;
+  flex-direction: row;
+  row-gap: 10px;
+  text-decoration: none;
+  color: rgb(3, 107, 204);
+  align-items: center;
+}
+
+.head__allcredit::after {
+  content: "";
+  width: 30px;
+  background-image: url(/Изображения/Стрелка.png);
+  aspect-ratio: 1;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transition: all 1s ease;
+}
+
+.head__allcredit:hover::after {
+  transform: rotate(360deg);
+}
+
+.head__credit {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.head__credit::before {
+  content: " ";
+  width: 35px;
+  aspect-ratio: 1;
+  background-image: url(/Изображения/Кашелёк\ для\ моих\ кредитов.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.FirstCard__dawn {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.FirstCard__dawn-head {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.FirstCard__dawn-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.MoreFirstCard {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background: rgb(201, 201, 250);
+  border: none;
+  margin-top: auto;
+  border-radius: 5px;
+}
+
+.MoreFirstCard::before {
+  content: " ";
+  width: 35px;
+  aspect-ratio: 1;
+  background-image: url("/Изображения/платёжная\ карточка\ для\ кнопки.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.Credit-repaid__head {
+  display: flex;
+  background: red;
+}
+
+.credit-progress__track {
+  flex: 1;
+  height: 6px;
+  background-color: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.credit-progress {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.credit-progress__fill {
+  /* width: 14%; */
+  height: 100%;
+  background: rgb(5, 83, 199);
+  border-radius: 10px;
+  transition: all 0.5s ease;
+}
+
+.credit-progress__label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2563eb;
+  min-width: 40px;
+  text-align: right;
+}
+
+/* Формы активные кредиты , общая задолжность и тд */
+
+.stat-card1,
+.stat-card2,
+.stat-card3,
+.stat-card4 {
+  transition: all 1s ease;
+}
+.stat-card1:hover,
+.stat-card2:hover,
+.stat-card3:hover,
+.stat-card4:hover {
+  transform: scaleY(1.1);
+}

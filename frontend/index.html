@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BankMenager</title>
+    <link rel="stylesheet" href="css.css" />
+  </head>
+  <body>
+    <div class="authentication" id="loginScreen">
+      <h1 class="MainText">Введите данные для входа</h1>
+      <div class="inputdata_aut">
+        <input
+          type="text"
+          placeholder="Введите логин"
+          class="nameaut inputLgnSc"
+          id="nameforauthorization"
+        />
+        <input
+          type="text"
+          placeholder="Введите пароль"
+          class="passwordaut inputLgnSc"
+          id="passwordforauthorization"
+        />
+      </div>
+      <div class="btn_aut">
+        <button class="btnlogin" id="login">Войти</button>
+        <a href="#" class="btnreg" id="firstregist">Зарегестрироватся</a>
+      </div>
+      <p id="loginError" class="err"></p>
+    </div>
+    <div class="registration" id="registerScreen" style="display: none">
+      <div class="InputData">
+        <h1>Введите данные для регистрации</h1>
+        <input
+          type="text"
+          placeholder="Введите имя"
+          id="nameregist"
+          class="inputReg"
+        />
+        <input
+          type="text"
+          placeholder="Введите фамилию"
+          id="lastnameregist"
+          class="inputReg"
+        />
+
+        <input
+          type="text"
+          placeholder="Введите отчество"
+          id="patronymicregist"
+          class="inputReg"
+        />
+
+        <input
+          type="text"
+          placeholder="Логин"
+          id="loginregist"
+          class="inputReg"
+        />
+        <input
+          type="text"
+          placeholder="Пароль"
+          id="passwordregist"
+          class="inputReg"
+        />
+        <input
+          type="text"
+          placeholder="Дату рождения"
+          id="hbdregist"
+          class="inputReg"
+        />
+      </div>
+      <button class="btnauthorization" id="secondregist">
+        Зарегистрироватся
+      </button>
+      <p id="regError" class="errorReg"></p>
+    </div>
+    <div class="dataPerson" id="mainScreen" style="display: none">
+      <h2>Мои данные</h2>
+      <table id="result"></table>
+      <button id="logoutBtn">Выйти</button>
+    </div>
+    <script src="renderer.js"></script>
+  </body>
+</html>
