@@ -18,7 +18,6 @@
 
   <ItemGroup>
     <Folder Include="Models\Данные профиля\" />
-    <Folder Include="Patterns\FacadeHtmlCredits\" />
     <Folder Include="Repositories\AddClientCredit\" />
     <Folder Include="Views\Shared\" />
     <Folder Include="wwwroot\css\" />

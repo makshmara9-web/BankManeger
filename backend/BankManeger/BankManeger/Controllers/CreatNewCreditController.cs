@@ -1,6 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using BankManeger.Patterns.ChainOfResponsibility;
+using BankManeger.Patterns.FacadeCreditHtml;
 using BankManeger.Repositories.AditionalInfoClient;
+using BankManeger.Models;
 namespace BankManeger.Controllers
 {
     [ApiController]
@@ -11,10 +13,13 @@ namespace BankManeger.Controllers
         private Approver _approver;
         private IcreatCredit _concretcredit;
         private IAditionalInfo _aditionalInfo;
-        public CreatNewCreditController(Approver approver, IcreatCredit creatCredit, IAditionalInfo aditionalInfo) { 
+        private IconcretCredit _concretCredit;
+
+        public CreatNewCreditController(Approver approver, IcreatCredit creatCredit, IAditionalInfo aditionalInfo, IconcretCredit concretCredit) { 
             this._approver = approver;
             this._concretcredit = creatCredit;
             this._aditionalInfo = aditionalInfo;
+            this._concretCredit = concretCredit;
         }
 
         [HttpPost("creatcredit")]
@@ -33,6 +38,16 @@ namespace BankManeger.Controllers
             }
             else return prov;
         }
+
+        [HttpGet("{clientId:int}")]
+        public async Task<CreditSummary?> GetClientCreditSummary(int clientId)
+        {
+
+             return await _concretCredit.getClientCreditSummary(clientId);
+
+
+        }
+
 
 
     }

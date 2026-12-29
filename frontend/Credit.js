@@ -50,6 +50,25 @@ $("CreditBtn").onclick = async () => {
   }
 };
 
+async function ShowInfoCreditClient() {
+  const data = await fetch(`${API}/api/creatnewcredit/${clientid}`);
+
+  if (!data.ok) {
+    $("CreditErrorData").textContent =
+      "Ошибка отобраения информации о кредитах";
+    throw new Error("Ошибка на стороне сервера " + data.Error);
+  }
+
+  const r = await data.json();
+
+  $("total-repaid-data").textContent = r.totalRepaidCreditCount;
+  $("OvarduePayment-data").textContent = r.overdueCount;
+  $("TotalCreditCount-data").textContent = r.activeCredits;
+  $("total-TotalCreditAmount").textContent = r.totalCreditAmount;
+}
+
+ShowInfoCreditClient().catch((e) => console.error(e));
+
 async function ShowAllCredit() {
   const data = await fetch(`${API}/api/AllCredit/${clientid}`);
 

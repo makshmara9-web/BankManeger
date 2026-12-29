@@ -44,7 +44,7 @@ namespace BankManeger.Repositories
             ActiveCredits = reader.IsDBNull(0) ? 0 : reader.GetInt32(0),
             TotalRepaidCreditCount = reader.IsDBNull(1) ? 0 : Convert.ToInt32(reader.GetValue(1)),
             OverdueCount = reader.IsDBNull(2) ? 0 : reader.GetInt32(2),
-            TotalDebt = (decimal)(reader.IsDBNull(3) ? 0f : Convert.ToSingle(reader.GetValue(3))),
+            TotalDebt = reader.GetDouble(3),
             NearestPaymentDate = reader.IsDBNull(4) ? DateTime.MinValue : reader.GetDateTime(4),
             TotalCreditAmount = (decimal)(reader.IsDBNull(5) ? 0f : Convert.ToSingle(reader.GetValue(5)))
         };
