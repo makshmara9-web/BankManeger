@@ -10,10 +10,10 @@ class CheckingForCompleteness : Approver
 
         if(infoClient == null) return false;
 
-        if (string.IsNullOrWhiteSpace(infoClient.Email)) return false;
-        if (infoClient.PhoneNumber == null) return false;
-        if (infoClient.Work == null) return false;
-        if (infoClient.MonthlyIncome == null) return false;
+        if (infoClient.Email == "0" || infoClient.Email == null) return false;
+        if (infoClient.PhoneNumber == null || infoClient.PhoneNumber == "0") return false;
+        if (infoClient.Work == null || infoClient.Work == "0") return false;
+        if (infoClient.MonthlyIncome == null ) return false;
 
         return true;
     }
