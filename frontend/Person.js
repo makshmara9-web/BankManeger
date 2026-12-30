@@ -38,7 +38,6 @@ async function LoadDashboard() {
 }
 
 LoadDashboard().catch((e) => console.error(e));
-
 $("logoutBtn").onclick = () => {
   sessionStorage.removeItem("clientId");
   window.location.href = "index.html";

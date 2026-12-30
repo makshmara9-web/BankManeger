@@ -6,8 +6,9 @@ public class CreatClientCredit
     [Required(ErrorMessage = "Обязательно для заполнения")]
     [StringLength(50, MinimumLength =6)]
     public string targettake { get; set; }
+
     [Required(ErrorMessage = "Обязательно для заполнения")]
-    [Range(typeof(decimal), "0", "79228162514264337593543950335", ErrorMessage = "Сумма не может быть отрицательной")]
+    [Range(typeof(int), "0", "79228162514264337593543950335", ErrorMessage = "Сумма не может быть отрицательной")]
     public decimal sumcredit { get; set; }
 
     [Required(ErrorMessage = "Обязательно для заполнения")]

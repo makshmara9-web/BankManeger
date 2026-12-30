@@ -32,9 +32,8 @@ async function Get(path) {
   const body = await r.json();
   return body;
 }
-$("CreditBtn").onclick = async () => {
-  $("CreditErrorData").textContent = "";
 
+$("CreditBtn").onclick = async () => {
   try {
     await Get("/api/aditionaL/aditional/" + clientid);
 
@@ -46,7 +45,9 @@ $("CreditBtn").onclick = async () => {
       additionalinfo: $("dataWhatTaken").value,
     });
   } catch (e) {
-    $("CreditErrorData").textContent = e.message;
+    if (e.status == 400) {
+      $("CreditErrorDataCredit").textContent = e.message;
+    }
   }
 };
 
