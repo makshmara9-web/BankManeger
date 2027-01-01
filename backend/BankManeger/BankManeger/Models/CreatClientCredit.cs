@@ -8,8 +8,8 @@ public class CreatClientCredit
     public string targettake { get; set; }
 
     [Required(ErrorMessage = "Обязательно для заполнения")]
-    [Range(typeof(int), "0", "79228162514264337593543950335", ErrorMessage = "Сумма не может быть отрицательной")]
-    public decimal sumcredit { get; set; }
+    [Range(typeof(int), "0", "1000000000", ErrorMessage = "Сумма не может быть отрицательной")]
+    public int sumcredit { get; set; }
 
     [Required(ErrorMessage = "Обязательно для заполнения")]
     public double procent{ get; set; }

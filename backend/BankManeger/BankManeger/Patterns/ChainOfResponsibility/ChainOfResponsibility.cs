@@ -5,7 +5,7 @@ class CheckingForCompleteness : Approver
 {
     protected override string Name => "не  полностью заполненной инфомации";
 
-    protected override bool CanApprov(decimal sum, AdditionalInfoClient infoClient)
+    protected override bool CanApprov(int sum, AdditionalInfoClient infoClient)
     {
 
         if(infoClient == null) return false;
@@ -24,9 +24,9 @@ class CheckForAnExcessivelyLargeLoan : Approver
 {
     protected override string Name => "Не корректной сумме кредита (для запрошения такой суммы обратитесь в тех поддержку)";
 
-    protected override bool CanApprov(decimal sum, AdditionalInfoClient infoClient)
+    protected override bool CanApprov(int sum, AdditionalInfoClient infoClient)
     {
-        if (sum > (decimal)Math.Pow(10, 10))
+        if (sum > Math.Pow(10, 10))
         {
             return false;
         }

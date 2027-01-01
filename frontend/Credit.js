@@ -3,8 +3,6 @@ const $ = (id) => document.getElementById(id);
 
 const clientid = sessionStorage.getItem("clientId");
 
-const POLL_INTERVAL_MS = 3000; // для перезагрузки страницы
-
 if (!clientid) window.location.href = "index.html";
 
 async function post(path, data) {
@@ -13,14 +11,12 @@ async function post(path, data) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(data),
   });
-  if (r != "Кредит успешно одобрен") {
-    throw new Error(await r.text());
-  }
 
-  const body = await r.json().catch(() => ({}));
+  const text = await r.text();
 
-  if (!r.ok) throw new Error(body.error || "Ошибка сервера " + r.status);
-  return body;
+  if (!r.ok) throw new Error(text || "Ошибка сервера " + r.status);
+
+  return text ? JSON.parse(text) : null;
 }
 
 async function Get(path) {
@@ -34,6 +30,8 @@ async function Get(path) {
 }
 
 $("CreditBtn").onclick = async () => {
+  $("CreditErrorDataCredit").textContent = "";
+
   try {
     await Get("/api/aditionaL/aditional/" + clientid);
 
@@ -44,10 +42,12 @@ $("CreditBtn").onclick = async () => {
       procent: $("procent").value,
       additionalinfo: $("dataWhatTaken").value,
     });
+    ShowAllCredit().catch((e) => console.error(e));
+    ShowInfoCreditClient().catch((e) => console.error(e));
+    $("CreditErrorDataCredit").textContent = "Кредит успешно оформлен";
   } catch (e) {
-    if (e.status == 400) {
-      $("CreditErrorDataCredit").textContent = e.message;
-    }
+    $("CreditErrorDataCredit").textContent =
+      "Ошибка при отправке запроса на получение кредита возможные причины (Неправильно заполнены поля, не корректная желаемая сумма ) ";
   }
 };
 
@@ -80,6 +80,8 @@ async function ShowAllCredit() {
   const datajson = await data.json();
 
   const arraycredits = Array.isArray(datajson) ? datajson.filter(Boolean) : [];
+
+  $("BodyTableAllCredit").innerHTML = "";
 
   for (const item of arraycredits) {
     tr = document.createElement("tr");
