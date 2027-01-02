@@ -31,8 +31,10 @@
             <div class="Card Card1-total-repaid">
               <div class="Creditdata Credit-repaid__head">
                 <span class="info-total-repaid font-style">Погашено</span>
-                <span class="data-total-repaid data-item" id="total-repaid-data"
-                  >213
+                <span
+                  class="data-total-repaid data-item"
+                  id="total-repaid-data"
+                >
                 </span>
               </div>
               <div class="Creditdata Credit-OverduePaymentCount">
@@ -40,8 +42,7 @@
                 <span
                   class="data-OvarduePayment data-item"
                   id="OvarduePayment-data"
-                  >23</span
-                >
+                ></span>
               </div>
               <div class="Creditdata Credit-TotalCreditCount">
                 <span class="info-TotalCreditCount font-style"
@@ -49,9 +50,8 @@
                 >
                 <span
                   class="data-TotalCreditCount data-item"
-                  id="TotalCreditCount -data"
-                  >23</span
-                >
+                  id="TotalCreditCount-data"
+                ></span>
               </div>
               <div class="Creditdata Credit-TotalCreditAmount">
                 <span class="info-TotalCreditAmount font-style"
@@ -59,15 +59,15 @@
                 </span>
                 <span
                   class="data-TotalCreditAmount data-item"
-                  id="total-TotalCreditAmount "
+                  id="total-TotalCreditAmount"
                 >
-                  32</span
-                >
+                </span>
               </div>
             </div>
+            <span id="CreditErrorData"></span>
           </div>
 
-          <div class="AllCredit-contentCredit">
+          <div class="AllCredit-contentCredit" id="AllCredit-contentCredit">
             <div class="AllCredit-info-head">
               <h1 class="Text-info">Все кредиты</h1>
             </div>
@@ -83,16 +83,7 @@
                     <th>Дата получения</th>
                   </tr>
                 </thead>
-                <tbody id="BodyTableAllCredit">
-                  <!-- <tr class="Tabledata" id="TableDataCredit">
-                    <td>1</td>
-                    <td>Постройка дома</td>
-                    <td>1000000</td>
-                    <td>500000</td>
-                    <td>15.7</td>
-                    <td>2007-05-04</td>
-                  </tr> -->
-                </tbody>
+                <tbody id="BodyTableAllCredit"></tbody>
               </table>
             </div>
           </div>
@@ -144,7 +135,7 @@
               <button class="CreditButton" id="CreditBtn">
                 Отправить на рассмотрение
               </button>
-              <span id="CreditErrorData"></span>
+              <span id="CreditErrorDataCredit"></span>
             </div>
           </div>
         </div>

@@ -11,7 +11,7 @@ namespace BankManeger.Patterns.ChainOfResponsibility
                 return next;
             }
 
-            public  string Handle(decimal sum, AdditionalInfoClient infoClient)
+            public  string Handle(int sum, AdditionalInfoClient infoClient)
             {
                 if (!CanApprov(sum,infoClient))
                 {
@@ -27,7 +27,7 @@ namespace BankManeger.Patterns.ChainOfResponsibility
             }
 
             protected abstract string Name { get; }
-            protected abstract bool CanApprov(decimal sum, AdditionalInfoClient infoClient);
+            protected abstract bool CanApprov(int sum, AdditionalInfoClient infoClient);
         }
 
     }

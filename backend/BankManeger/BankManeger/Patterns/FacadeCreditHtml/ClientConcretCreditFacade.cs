@@ -1,5 +1,6 @@
 ﻿using BankManeger.Data;
 using BankManeger.Models;
+using BankManeger.Repositories;
 using Microsoft.Data.SqlClient;
 namespace BankManeger.Patterns.FacadeCreditHtml
 {
@@ -9,8 +10,12 @@ namespace BankManeger.Patterns.FacadeCreditHtml
 
         private readonly DataBase _dataBase;
 
-        public ClientConcretCreditFacade(DataBase dataBase) => _dataBase = dataBase;
-
+        private ICreditRepository _creditRepository;
+        public ClientConcretCreditFacade(DataBase dataBase,ICreditRepository creditRepository)
+        {
+            _dataBase = dataBase;
+            _creditRepository = creditRepository;
+        }
         private string SqlSelectSql = "SELECT [idCreditConcret], [Industry],[CreditAmount] ,[RepaidAmount],[InterestRate]" +
             ",[DateOfReceipt]  FROM ClientCredits";
 
@@ -35,7 +40,7 @@ namespace BankManeger.Patterns.FacadeCreditHtml
             while (await reader.ReadAsync())
             {
 
-                list.Add(Map(reader));
+                list.Add(MapConcretCredit(reader));
 
             }
 
@@ -44,7 +49,14 @@ namespace BankManeger.Patterns.FacadeCreditHtml
 
         }
 
-        private ConcretCredit Map(SqlDataReader reader) => new ConcretCredit()
+        public async Task<CreditSummary?> getClientCreditSummary(int id)
+        {
+
+            return await _creditRepository.GetClientDashboardAsync(id);
+
+        }
+
+        private ConcretCredit MapConcretCredit(SqlDataReader reader) => new ConcretCredit()
         {
             IdCredit = reader.GetInt32(0),
             Industry = reader.GetString(1),
@@ -53,6 +65,7 @@ namespace BankManeger.Patterns.FacadeCreditHtml
             InterestRate = (float)reader.GetDouble(4),
             DateOfReceipt = reader.GetDateTime(5),
         };
+
 
 
     }
